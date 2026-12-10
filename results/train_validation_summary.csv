@@ -1,0 +1,3 @@
+sample,start,end,completed_trades,closed_trade_net_pnl,annualized_daily_sharpe,complete_period
+train,2026-08-03,2026-08-31,1633,1122.4999999999739,6.468704315357637,True
+validation,2026-09-01,2026-09-15,696,246.49999999998045,1.7088973622042292,True

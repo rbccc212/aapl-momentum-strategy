@@ -1,0 +1,6 @@
+{
+  "signal_dir": "data/volume_signals",
+  "trades_parquet": "data/trades_clean_rth.parquet",
+  "quotes_dir": "data/quotes",
+  "output_dir": "outputs"
+}
